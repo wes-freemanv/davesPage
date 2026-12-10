@@ -1,0 +1,678 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Scarbrough · Crye-Leike Real Estate Services</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-terracotta': '#A83A24',
+        'brand-charcoal': '#3E3E40',
+        'light-primary': '#87230F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#A83A24',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#894F42',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDB1A1',
+        'light-on-secondary-container': '#794135',
+        'light-tertiary': '#004E66',
+        'light-on-tertiary': '#FFFFFF',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DBD9DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F5',
+        'light-surface-container': '#EFEDEF',
+        'light-surface-container-high': '#EAE7EA',
+        'light-surface-container-highest': '#E4E2E4',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#FCDBD5',
+        'light-on-surface-variant': '#58423D',
+        'light-outline': '#8B716C',
+        'light-outline-variant': '#DFC0B9',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F2F0F2',
+        'light-inverse-primary': '#FFB4A4',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '80px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Faustina"', 'sans-serif'],
+        'headline': ['"Faustina"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.2px', fontWeight: '600' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.8px', fontWeight: '600' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '300ms',
+        'image-hover': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'image-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Faustina:wght@500;600&amp;family=Instrument+Sans:wght@400;500;600&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    .architectural-grid-bg {
+      background-image: linear-gradient(to right, rgba(223, 192, 185, 0.22) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(223, 192, 185, 0.22) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-surface-variant selection:text-light-on-surface">
+  <div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY NAVIGATION HEADER -->
+    <header class="sticky top-0 z-50 bg-light-surface/90 backdrop-blur-md border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-5 md:px-8 h-20 flex items-center justify-between gap-6">
+        <!-- Brand Mark: Crye-Leike + David Scarbrough -->
+        <a href="#top" class="flex items-center gap-3.5 shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+          <div class="bg-light-on-surface text-light-surface px-3 py-1.5 rounded-sm border-b-2 border-brand-terracotta flex flex-col leading-none">
+            <span class="font-title text-title-md tracking-tight uppercase" data-design-text-token="title-md">CRYE-LEIKE<sup class="text-label-md">®</sup></span>
+            <span class="font-mono text-label-md tracking-widest uppercase text-light-inverse-on-surface" data-design-text-token="label-md">Real Estate Services</span>
+          </div>
+          <div class="hidden sm:flex flex-col">
+            <span class="font-headline text-title-lg text-light-on-surface leading-tight" data-design-text-token="title-lg">David Scarbrough</span>
+            <span class="font-label text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Broker · CFSP</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary" class="hidden lg:flex items-center gap-8">
+          <a href="#top" class="font-label text-label-lg text-light-primary border-b border-light-primary pb-0.5 transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="#portfolio" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Buy</a>
+          <a href="#advisory" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Sell</a>
+          <a href="#portfolio" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Listings</a>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="flex items-center gap-3">
+          <a href="tel:8657764162" class="hidden md:inline-flex items-center gap-2 px-4 py-2.5 rounded border border-light-outline-variant text-light-on-surface hover:border-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change tabular-nums">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">call</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Call Us</span>
+          </a>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openConsultationModal()" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary hover:bg-brand-terracotta active:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Book a Consultation</span>
+          </button>
+
+          <!-- Mobile Menu Button -->
+          <button type="button" id="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low cursor-pointer">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" class="hidden lg:hidden border-t border-light-outline-variant bg-light-surface px-5 py-4">
+        <nav aria-label="Mobile" class="flex flex-col gap-3">
+          <a href="#top" class="font-label text-label-lg text-light-primary py-1.5" data-design-text-token="label-lg">Home</a>
+          <a href="#portfolio" class="font-label text-label-lg text-light-on-surface py-1.5" data-design-text-token="label-lg">Buy</a>
+          <a href="#advisory" class="font-label text-label-lg text-light-on-surface py-1.5" data-design-text-token="label-lg">Sell</a>
+          <a href="#portfolio" class="font-label text-label-lg text-light-on-surface py-1.5" data-design-text-token="label-lg">Listings</a>
+          <a href="tel:8657764162" class="inline-flex items-center gap-2 font-label text-label-lg text-light-primary py-1.5 tabular-nums">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+            <span data-design-text-token="label-lg">Call Us · 865.776.4162</span>
+          </a>
+          <button type="button" onclick="openConsultationModal()" class="mt-1 inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg cursor-pointer">
+            <span data-design-text-token="label-lg">Book a Consultation</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- HERO SECTION -->
+      <section class="relative bg-light-surface architectural-grid-bg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 pt-10 pb-14 md:pt-14 md:pb-20">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end mb-10">
+            <div class="lg:col-span-7 flex flex-col gap-5">
+              <div class="inline-flex items-center gap-2.5 self-start px-3 py-1 rounded-sm border border-light-outline-variant bg-light-surface">
+                <span class="w-2 h-2 rounded-full bg-brand-terracotta"></span>
+                <span class="font-mono text-mono-md text-light-on-surface-variant uppercase" data-design-text-token="mono-md">Loudon &amp; East Tennessee</span>
+              </div>
+
+              <!-- COMPONENT: typography-display -->
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile md:text-display-xl text-light-on-surface text-balance">Where you can buy a home.</h1>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-6">
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Seasoned residential and commercial representation led by David Scarbrough, Broker &amp; CFSP—combining three decades of East Tennessee market mastery with trusted local craftsmanship.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-3">
+                <!-- COMPONENT: button-primary -->
+                <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="openConsultationModal()" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded bg-light-primary text-light-on-primary hover:bg-brand-terracotta active:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Get a Free Quote</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </button>
+
+                <!-- COMPONENT: button-secondary -->
+                <a data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" href="tel:8657764162" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded border border-light-on-surface bg-light-surface text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-surface transition-colors duration-state-change ease-state-change tabular-nums">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">call</span>
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Call Us Now</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cinematic Full-Width Architectural Frame -->
+          <div class="relative rounded-lg overflow-hidden border border-light-outline-variant shadow-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmyNUUtaKpnyZg6S3q6f9Zz0JlAH4cJEfbbsiFc52oEHN9s3Xu5s4FYUINnek2grlkdh09K-dLyuEtJi6DXaJcZgFA8joRffeqbruR0TQjUe3bq9b4YpWbpLNVR3t3YirlOJUhkEgYxxih7sUl6rIP3iOM3oGYsUlVZWwFjX26UXRpusahBXIXTZMHTvqLQqwUTufRjbNQHd_QQOvg7zTPVgoA6ysxqFeNM_EYEmnzq6Z0y0k" alt="Custom stone and timber lakefront estate in Loudon, Tennessee at golden hour" class="w-full h-[360px] md:h-[520px] lg:h-[580px] object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-light-on-surface/55 via-transparent to-transparent pointer-events-none"></div>
+
+            <!-- Glassmorphic Architectural Overlay Card -->
+            <div class="absolute bottom-5 left-5 right-5 md:left-8 md:right-auto md:max-w-md bg-light-surface/90 backdrop-blur-md border border-light-outline-variant rounded p-5 flex items-center justify-between gap-6">
+              <div class="flex flex-col gap-1">
+                <span class="font-mono text-label-md uppercase text-light-primary" data-design-text-token="label-md">Featured Waterfront · Tellico Lake</span>
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">412 Harbour Pointe Drive</span>
+                <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">5 Bed · 5.5 Bath · 5,140 Sq Ft</span>
+              </div>
+              <a href="#portfolio" aria-label="View featured Tellico Lake listing" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary text-light-on-primary hover:bg-brand-terracotta transition-colors duration-state-change shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST / STATS SECTION -->
+      <section aria-label="Firm credentials and track record" class="bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-light-outline-variant">
+            <div class="py-8 sm:pr-8 flex flex-col gap-2">
+              <span class="font-display text-display-lg-mobile md:text-display-lg text-light-primary tabular-nums" data-design-text-token="display-lg">30+</span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Years Experience</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Navigating East Tennessee residential, lakefront, and commercial markets since 1995.</p>
+            </div>
+
+            <div class="py-8 sm:px-8 flex flex-col gap-2">
+              <span class="font-display text-display-lg-mobile md:text-display-lg text-light-primary tabular-nums" data-design-text-token="display-lg">1,000+</span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Properties Sold</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Proven negotiation and closing execution across Loudon, Monroe, and Knox counties.</p>
+            </div>
+
+            <div class="py-8 sm:px-8 flex flex-col gap-2">
+              <span class="font-display text-display-lg-mobile md:text-display-lg text-light-primary" data-design-text-token="display-lg">Vetted</span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Local Contractors</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Direct access to trusted builders, inspectors, and trades for turnkey readiness.</p>
+            </div>
+
+            <div class="py-8 sm:pl-8 flex flex-col gap-2">
+              <span class="font-display text-display-lg-mobile md:text-display-lg text-light-primary" data-design-text-token="display-lg">CFSP</span>
+              <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Certified Broker</span>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Crye-Leike Real Estate Services leadership grounded in financial stewardship.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS / PORTFOLIO / RECENT WORK -->
+      <section id="portfolio" class="bg-light-surface py-16 md:py-24 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+          <!-- Section Header + Category Tabs -->
+          <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12">
+            <div class="flex flex-col gap-3 max-w-2xl">
+              <span class="font-mono text-mono-md uppercase text-light-primary" data-design-text-token="mono-md">Selected Portfolio &amp; Recent Closings</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Curated listings &amp; past residences sold across East Tennessee.
+              </h2>
+            </div>
+
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="shrink-0">
+              <div role="tablist" aria-label="Portfolio categories" class="flex flex-wrap items-center gap-6 border-b border-light-outline-variant">
+                <button role="tab" type="button" data-filter="all" aria-selected="true" class="portfolio-tab pb-3 border-b-2 border-light-primary text-light-primary transition-colors duration-state-change cursor-pointer">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">All Work</span>
+                </button>
+                <button role="tab" type="button" data-filter="residential" aria-selected="false" class="portfolio-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Residential</span>
+                </button>
+                <button role="tab" type="button" data-filter="commercial" aria-selected="false" class="portfolio-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Commercial</span>
+                </button>
+                <button role="tab" type="button" data-filter="emergency" aria-selected="false" class="portfolio-tab pb-3 border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change cursor-pointer">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Emergency Installation</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Asymmetrical Editorial Portfolio Grid -->
+          <div id="portfolio-grid" class="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+
+            <!-- Item 1: Large Feature (7 cols) — Residential -->
+            <article data-category="residential" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="portfolio-item md:col-span-7 group bg-light-surface border border-light-outline-variant rounded overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-surface-enter flex flex-col">
+              <div class="relative aspect-[16/10] overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrClDgs9enaT9HBAcGuJUL5AiPr4Kh7RAumqC2lIJDmpvJ3DpvEaNMQ3XfhrP2-yVlb5d08C_lnatC0emfsChXaHXWec5lKhQKPXtM_bIEk9zLVxX8V9ZnSSZMGyYkKFJ8Bdlv9Sjjbs6GEZtTL5xFTD5dGcS3Q4Fu-V011nStwDbRTuEaCqI2Nao9xXz-bTAwQqkh6hidoo5aXRD8sgP4lbH31uE-Ovkw4iBwLhR0v8QSOcV41S-a7fzWlk" alt="Brick and limestone lakefront home with private dock on Tellico Lake" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-image-hover ease-image-hover">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-sm bg-light-surface/95 border border-light-outline-variant font-mono text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Active Listing · Residential</span>
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <header class="flex items-center justify-between gap-4">
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Tellico Cove Waterfront</h3>
+                    <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$1,485,000</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Private deep-water dock, natural limestone terrace, and panoramic main-channel views in Loudon, TN.
+                  </p>
+                </div>
+                <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">4 BD · 4.5 BA · 4,280 SQ FT</span>
+                  <button type="button" onclick="openConsultationModal(&#39;Tellico Cove Waterfront&#39;)" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:text-brand-terracotta transition-colors duration-state-change cursor-pointer">
+                    <span data-design-text-token="label-lg">Inquire</span>
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 2: Tall Editorial Portrait (5 cols) — Residential Sold -->
+            <article data-category="residential" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="portfolio-item md:col-span-5 group bg-light-surface border border-light-outline-variant rounded overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-surface-enter flex flex-col">
+              <div class="relative aspect-[4/3] md:aspect-auto md:flex-1 overflow-hidden bg-light-surface-container min-h-[260px]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBve_WUasz4gc-MEQUHSgBkE3w1QV_JXfhO60jwE63Q1Hf1n1rGx9rUB_lkDuYk_EYjeA-MW04dUoNZCnKirYsNrrULrY7lKr04QAUv9dWo1qXBmDF08OHdxLio8rqA_Q8fo9lAEe1Q6K1anEXP-xTIRww8nmPWv8N64FBlTgBpx3S67eA8fQVU61eSQm_nZrgoB8jTzRoS9aQ9xXP6zo-Db4_ik-lEFjsYAbNoa1fieUSBw4n6shKQPhns" alt="Southern modern-Georgian whitewashed brick residence in Farragut" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-image-hover ease-image-hover">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-sm bg-light-on-surface text-light-surface font-mono text-label-md uppercase" data-design-text-token="label-md">Sold · Residential</span>
+              </div>
+              <div class="p-6 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <header class="flex items-center justify-between gap-4">
+                    <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Farragut Georgian Manor</h3>
+                    <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">$1,120,000</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Closed in 14 days above asking with pre-listing architectural staging.
+                  </p>
+                </div>
+                <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">5 BD · 4 BA · 3,910 SQ FT</span>
+                  <span class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">Closed Q3</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 3: Commercial (4 cols) -->
+            <article data-category="commercial" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="portfolio-item md:col-span-4 group bg-light-surface border border-light-outline-variant rounded overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-surface-enter flex flex-col">
+              <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpACKiVA9kMmcdH8sJBnCRTjWQH6tbGcH6KCXzW8f3f5Y4G5apkXsjBPxECu0T_BRSQe5LCm1k2iZGp2COWYtk5v8iJLAeRvNZCYrhPNjtuCXyBl1iVZAY07p9mDvTQtbBR9NO8CzfB81XVEsPjIHxD_YG2kHLd8i9ctmxffM-tRFZi3bsdAl75fqblEZFe35Xy0Hr4bpeeg_2jis_qUznApvhrXWD2RflcRc-IKm1IblDqNewpSxt6_8VIQ" alt="Brick and steel commercial office and retail building in Loudon Village Square" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-image-hover ease-image-hover">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-sm bg-light-surface/95 border border-light-outline-variant font-mono text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Sold · Commercial</span>
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <header class="flex items-center justify-between gap-4">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Village Square Corridor</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$2,350,000</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    12,400 Sq Ft mixed-use retail and professional suite complex in Loudon, TN.
+                  </p>
+                </div>
+                <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">CAP 7.2% · 100% LEASED</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 4: Emergency Installation / Rapid Turnkey Prep (4 cols) -->
+            <article data-category="emergency" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="portfolio-item md:col-span-4 group bg-light-surface border border-light-outline-variant rounded overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-surface-enter flex flex-col">
+              <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrByzER58wsmgCyd68S9TFvHQJcaJ6p4E-vpNjxAWN0c1XmZW2gzJ2JGO13odZxRV7b3nPhVauBne3Bta4_AVA81WebL-dxUKDXP0XwmUkZmonk5LgWsh1Sx9Ws57C7xJ9HIeRVBOmoLDwuk4lWOk7Ml31puBFnu9HnYPUiHafP0ubjuI-b4IggNDeBS_v2bUUB9qYF5wWbkFPkTnuKTBvx9jQrR21WnQtvLlpo7B6HJw7xhDwhqmXIClXM3f2Hys-Dy9A" alt="Custom white oak kitchen and marble island after rapid contractor restoration" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-image-hover ease-image-hover">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-sm bg-light-surface/95 border border-light-outline-variant font-mono text-label-md uppercase text-light-primary" data-design-text-token="label-md">Emergency Installation</span>
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <header class="flex items-center justify-between gap-4">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Lenoir City Turnkey Restore</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$789,000</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Rapid local-contractor kitchen, HVAC, and structural readiness completed in 18 days prior to closing.
+                  </p>
+                </div>
+                <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">3,120 SQ FT · SOLD</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Item 5: Residential Ridge Estate (4 cols) -->
+            <article data-category="residential" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="portfolio-item md:col-span-4 group bg-light-surface border border-light-outline-variant rounded overflow-hidden shadow-sm hover:shadow-md transition-shadow duration-surface-enter flex flex-col">
+              <div class="relative aspect-[4/3] overflow-hidden bg-light-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtBaCOvv5mvbH7wXTZCXZ_mqQ-G2JKbLXmDxW3Gkki1wOP_F0En2EhSaEVd3FmeqRuNbMWKelHJhHc9WLyLJr-4Bf-SeTiINkC3WNQ-4x6l7eibEIIACo2hVAdYVvsRbcZjvY9aOKx8jyyEXwSqhPivIkLEAa1kWguJHG8Lo3eQDLCjCipLpDPPlt6TJRHiVkVkfnqNQwggr8-pJojzy4SfvB6cEZs_sOTAfLWlHWoHLKDUA5a1wrdGCqThQ" alt="Custom stone and cedar ridge-top residence in East Tennessee at twilight" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-image-hover ease-image-hover">
+                <span class="absolute top-4 left-4 px-3 py-1 rounded-sm bg-light-surface/95 border border-light-outline-variant font-mono text-label-md uppercase text-light-on-surface" data-design-text-token="label-md">Active Listing · Residential</span>
+              </div>
+              <div class="p-6 flex-1 flex flex-col justify-between gap-4">
+                <div class="flex flex-col gap-2">
+                  <header class="flex items-center justify-between gap-4">
+                    <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Rarity Bay Ridge Residence</h3>
+                    <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">$945,000</span>
+                  </header>
+                  <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                    Stone and cedar craftsman architecture with 2.4 private acres and Smoky Mountain views.
+                  </p>
+                </div>
+                <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-4">
+                  <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">4 BD · 3.5 BA · 3,640 SQ FT</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ADVISORY & CONSULTATION BAND -->
+      <section id="advisory" class="bg-light-surface-container-low py-16 md:py-20 border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7 flex flex-col gap-4">
+              <span class="font-mono text-mono-md uppercase text-light-primary" data-design-text-token="mono-md">Direct Broker Representation</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Buying, selling, or preparing a property with local precision.
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Whether you are acquiring a Tellico Lake estate, positioning a commercial asset, or coordinating urgent contractor repairs before listing, David Scarbrough provides direct senior-level counsel from first walkthrough to closing table.
+              </p>
+            </div>
+
+            <div class="lg:col-span-5">
+              <!-- COMPONENT: card-action -->
+              <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface border border-light-outline-variant rounded p-7 flex flex-col gap-6 shadow-sm">
+                <header class="flex flex-col gap-1">
+                  <span class="font-label text-label-md uppercase text-light-primary" data-design-text-token="label-md">Crye-Leike Loudon Office</span>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">David Scarbrough, Broker, CFSP</h3>
+                </header>
+                <div class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant tabular-nums">
+                  <div class="flex items-center gap-2.5">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">phone_iphone</span>
+                    <span data-design-text-token="body-md">Direct: 865.776.4162</span>
+                  </div>
+                  <div class="flex items-center gap-2.5">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">business</span>
+                    <span data-design-text-token="body-md">Office: 865.458.3000</span>
+                  </div>
+                  <div class="flex items-center gap-2.5">
+                    <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="body-md">296 B Village Square Drive, Loudon, TN 37774</span>
+                  </div>
+                </div>
+                <footer class="flex flex-wrap items-center gap-3 pt-2 border-t border-light-outline-variant">
+                  <button type="button" onclick="openConsultationModal()" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary hover:bg-brand-terracotta transition-colors duration-state-change cursor-pointer">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Book a Consultation</span>
+                  </button>
+                  <a href="tel:8657764162" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded border border-light-outline-variant text-light-on-surface hover:border-light-on-surface transition-colors duration-state-change">
+                    <span class="font-label text-label-lg" data-design-text-token="label-lg">Call Us Now</span>
+                  </a>
+                </footer>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-brand-charcoal text-light-inverse-on-surface">
+      <div class="max-w-7xl mx-auto px-5 md:px-8 py-14 md:py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-light-outline">
+          <!-- Brand & Description -->
+          <div class="lg:col-span-4 flex flex-col gap-5">
+            <div class="flex items-center gap-3.5">
+              <div class="bg-light-surface text-light-on-surface px-3 py-1.5 rounded-sm border-b-2 border-brand-terracotta flex flex-col leading-none">
+                <span class="font-title text-title-md tracking-tight uppercase" data-design-text-token="title-md">CRYE-LEIKE<sup class="text-label-md">®</sup></span>
+                <span class="font-mono text-label-md tracking-widest uppercase text-light-on-surface-variant" data-design-text-token="label-md">Real Estate Services</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline text-title-lg text-light-surface" data-design-text-token="title-lg">David Scarbrough</span>
+                <span class="font-label text-label-md text-light-inverse-primary uppercase" data-design-text-token="label-md">Broker · CFSP</span>
+              </div>
+            </div>
+            <p class="font-body text-body-md text-light-inverse-on-surface max-w-sm text-pretty" data-design-text-token="body-md">
+              Trusted residential, commercial, and lakefront real estate representation across Loudon County and East Tennessee for over 30 years.
+            </p>
+            <div class="flex items-center gap-3">
+              <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-sm border border-light-outline flex items-center justify-center hover:border-light-surface transition-colors duration-state-change">
+                <span class="font-mono text-label-md" data-design-text-token="label-md">IN</span>
+              </a>
+              <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-sm border border-light-outline flex items-center justify-center hover:border-light-surface transition-colors duration-state-change">
+                <span class="font-mono text-label-md" data-design-text-token="label-md">IG</span>
+              </a>
+              <a href="#" aria-label="Facebook" class="w-9 h-9 rounded-sm border border-light-outline flex items-center justify-center hover:border-light-surface transition-colors duration-state-change">
+                <span class="font-mono text-label-md" data-design-text-token="label-md">FB</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Services -->
+          <div class="lg:col-span-2 flex flex-col gap-3">
+            <h3 class="font-label text-label-md uppercase text-light-inverse-primary" data-design-text-token="label-md">Services</h3>
+            <ul class="flex flex-col gap-2.5 font-body text-body-md">
+              <li><a href="#portfolio" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Residential Buying</a></li>
+              <li><a href="#advisory" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Listing &amp; Valuation</a></li>
+              <li><a href="#portfolio" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Commercial Advisory</a></li>
+              <li><a href="#portfolio" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Local Contractors</a></li>
+            </ul>
+          </div>
+
+          <!-- Company -->
+          <div class="lg:col-span-2 flex flex-col gap-3">
+            <h3 class="font-label text-label-md uppercase text-light-inverse-primary" data-design-text-token="label-md">Company</h3>
+            <ul class="flex flex-col gap-2.5 font-body text-body-md">
+              <li><a href="#top" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Home</a></li>
+              <li><a href="#portfolio" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Buy</a></li>
+              <li><a href="#advisory" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Sell</a></li>
+              <li><a href="#portfolio" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Listings</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact & Service Areas -->
+          <div class="lg:col-span-4 flex flex-col gap-3">
+            <h3 class="font-label text-label-md uppercase text-light-inverse-primary" data-design-text-token="label-md">Contact &amp; Service Areas</h3>
+            <div class="flex flex-col gap-2 font-body text-body-md tabular-nums">
+              <a href="tel:8657764162" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Direct: 865.776.4162</a>
+              <a href="tel:8654583000" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">Office: 865.458.3000</a>
+              <a href="mailto:david@scarbrougheffect.com" class="hover:text-light-surface transition-colors" data-design-text-token="body-md">david@scarbrougheffect.com</a>
+              <span data-design-text-token="body-md">296 B Village Square Drive, Loudon, TN 37774</span>
+              <span class="text-light-inverse-primary pt-1" data-design-text-token="body-md">Serving Loudon, Tellico Village, Lenoir City, Farragut &amp; Greater Knoxville</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-body text-body-md text-light-inverse-on-surface">
+          <span data-design-text-token="body-md">© 2026 David Scarbrough · Crye-Leike Realtors®. All rights reserved.</span>
+          <span class="font-mono text-mono-md" data-design-text-token="mono-md">scarbrougheffect.com</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- CONSULTATION / FREE QUOTE MODAL -->
+  <div id="consultation-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="hidden fixed inset-0 z-50 bg-light-on-surface/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-light-surface border border-light-outline-variant rounded-lg max-w-lg w-full p-6 md:p-8 shadow-lg flex flex-col gap-6">
+      <div class="flex items-start justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="font-mono text-label-md uppercase text-light-primary" data-design-text-token="label-md">Free Quote &amp; Consultation</span>
+          <h2 id="modal-title" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Speak with David Scarbrough</h2>
+        </div>
+        <button type="button" onclick="closeConsultationModal()" aria-label="Close consultation dialog" class="w-9 h-9 rounded border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low cursor-pointer">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <form id="consultation-form" onsubmit="handleConsultationSubmit(event)" class="flex flex-col gap-4">
+        <div class="flex flex-col gap-1.5">
+          <label for="client-name" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Full Name</label>
+          <input id="client-name" type="text" required placeholder="Your name" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="flex flex-col gap-1.5">
+            <label for="client-phone" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Phone</label>
+            <input id="client-phone" type="tel" required placeholder="(865) 555-0192" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="client-interest" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Interest</label>
+            <select id="client-interest" class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0">
+              <option>Buying a Home</option>
+              <option>Selling / Free Valuation</option>
+              <option>Commercial Property</option>
+              <option>Emergency Installation / Prep</option>
+            </select>
+          </div>
+        </div>
+        <div class="flex flex-col gap-1.5">
+          <label for="client-notes" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Property or Timeline Notes</label>
+          <textarea id="client-notes" rows="3" placeholder="Tell us about your neighborhood, timeline, or property goals..." class="rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3 rounded bg-light-primary text-light-on-primary hover:bg-brand-terracotta transition-colors duration-state-change font-label text-label-lg cursor-pointer">
+          <span data-design-text-token="label-lg">Request Consultation</span>
+        </button>
+      </form>
+
+      <div id="consultation-success" class="hidden flex flex-col gap-3 py-4 text-center">
+        <span class="material-symbols-outlined text-display-lg text-light-primary mx-auto" aria-hidden="true">check_circle</span>
+        <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Request Received</h3>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          David Scarbrough&#39;s office will reach out shortly, or call 865.776.4162 directly.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuToggle && mobileMenu) {
+      menuToggle.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuToggle.setAttribute('aria-expanded', String(isHidden));
+      });
+    }
+
+    // Portfolio category filtering
+    const tabs = document.querySelectorAll('.portfolio-tab');
+    const items = document.querySelectorAll('.portfolio-item');
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const filter = tab.getAttribute('data-filter');
+        tabs.forEach((t) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', String(active));
+          t.classList.toggle('border-light-primary', active);
+          t.classList.toggle('text-light-primary', active);
+          t.classList.toggle('border-transparent', !active);
+          t.classList.toggle('text-light-on-surface-variant', !active);
+        });
+        items.forEach((item) => {
+          const cat = item.getAttribute('data-category');
+          const show = filter === 'all' || cat === filter;
+          item.classList.toggle('hidden', !show);
+        });
+      });
+    });
+
+    // Consultation modal
+    const modal = document.getElementById('consultation-modal');
+    const form = document.getElementById('consultation-form');
+    const success = document.getElementById('consultation-success');
+    const notes = document.getElementById('client-notes');
+
+    function openConsultationModal(propertyName) {
+      if (!modal) return;
+      if (form && success) {
+        form.classList.remove('hidden');
+        success.classList.add('hidden');
+      }
+      if (propertyName && notes) {
+        notes.value = `Interested in ${propertyName}.`;
+      }
+      modal.classList.remove('hidden');
+    }
+
+    function closeConsultationModal() {
+      if (!modal) return;
+      modal.classList.add('hidden');
+    }
+
+    function handleConsultationSubmit(e) {
+      e.preventDefault();
+      if (form && success) {
+        form.classList.add('hidden');
+        success.classList.remove('hidden');
+      }
+    }
+  </script>
+
+
+</body></html>
